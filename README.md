@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @shilpa-techno
-- 👀 I’m interested in devops, kubernates, multicloud
-- 🌱 I’m currently learning argocd
+- 👀 I’m interested in devops, kubernates, multicloud, data enginnering
+- 🌱 I’m currently learning argocd, databricks
 - 💞️ I’m looking to collaborate on multicloud and devops
 
 <!---
